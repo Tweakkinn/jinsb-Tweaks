@@ -1,0 +1,19 @@
+{
+ "name": "Tweakkinn",
+ "description": "Tweaks for jinsb by Tweakkinn.",
+ "packages": [
+  {
+   "id": "com.tweakkinn.closelock",
+   "name": "CloseLock",
+   "version": "1.5",
+   "author": "Tweakkinn",
+   "description": "iPhone Duo: locks when folded closed, unless an app is in front - the Lock On Close Shortcuts automation, without the automation.",
+   "section": "Lock Screen",
+   "only": "duo",
+   "file": "packages/com.tweakkinn.closelock-1.5.json",
+   "sha256": "f19d838f4e0cfa2bdd259c42f5f7d1e64d30cd68e190ad4b27f71fa2854e4e2a",
+   "icon": "icons/com.tweakkinn.closelock.png"
+  }
+ ],
+ "icon": "icon.png"
+}

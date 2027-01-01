@@ -1,0 +1,15 @@
+{
+  "id": "com.tweakkinn.closelock",
+  "name": "CloseLock",
+  "version": "1.5",
+  "only": "duo",
+  "author": "Tweakkinn",
+  "section": "Lock Screen",
+  "description": "iPhone Duo: locks when folded closed, unless an app is in front - the Lock On Close Shortcuts automation, without the automation.",
+  "prefs": [
+    { "key": "delay", "title": "Wait before locking after a fold, seconds", "kind": "slider", "default": 0.3, "min": 0, "max": 2, "step": 0.1 },
+    { "key": "probe", "title": "Log the probe report at startup", "kind": "switch", "default": true },
+    { "key": "pipLock", "title": "Lock when folded with a PiP video playing", "kind": "switch", "default": true },
+    { "kind": "note", "title": "v1.5 adds the PiP setting. A PiP video floats over the home screen without changing the app in front, so v1.4 locked over it (the 1.4 retest saw this). Now: with the setting on - the default, as v1.4 did - a fold with PiP playing still locks; with it off, the PiP video counts as an app in front and the fold leaves it be. The check reads the window list for a visible window whose class name says PiP; the start-up probe report says what it finds, and a fold with the setting off logs the windows it declined to lock over. A fold on the home screen locks, a fold with an app in front does not. Keep the system Close to Lock setting off; the Shortcuts automation is not needed. To test: put a video in PiP over the home screen and fold it - it locks (setting on); set the PiP setting off and fold again - it does not." }
+  ]
+}
